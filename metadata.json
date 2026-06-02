@@ -1,0 +1,6 @@
+{
+  "name": "Aura Gallery",
+  "description": "A premium, offline-first progressive media gallery with smart albums, customizable themes, gesture-driven media viewer, and local file storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
